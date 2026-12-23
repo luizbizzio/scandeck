@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ScanDeck"
+type: software
+authors:
+  - given-names: Luiz
+    family-names: Bizzio
+    orcid: "https://orcid.org/0009-0007-3653-0926"
+abstract: "A browser-based platform for creating, storing, scanning, and playing miniature games encoded directly within QR codes and barcodes."
+repository-code: "https://github.com/luizbizzio/scandeck"
+license: Apache-2.0
+keywords:
+  - QR codes
+  - barcodes
+  - data encoding
+  - browser games
+  - game development
